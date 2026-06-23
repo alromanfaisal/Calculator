@@ -66,3 +66,10 @@ body{
 button.zero {
   grid-column: span 2;
 }
+.button.control {
+  background-color: #ff4d4d;
+  color: #fff;
+}
+.button.control:hover {
+  background-color: #ff1a1a;
+}

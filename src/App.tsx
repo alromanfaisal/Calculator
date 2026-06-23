@@ -1,5 +1,29 @@
+import { useState } from "react";
 
 const App = () => {
+  const [display, setDisplay] = useState("");
+//handle button click
+const handleClick = (value: string) => {
+  setIput((prevInput) => prevInput + value);
+};
+//handle clear
+const handleClear = () => {
+  setInput("");
+}
+//handle delete
+const handleDelete = () => {
+  setInput((prevInput) => prevInput.slice(0, -1));
+}
+//handle equal
+const handleEqual = () => {
+  try {
+    const result = eval(display);
+    setDisplay(result.toString());
+  } catch (error) {
+    setDisplay("Error");
+  }
+} 
+
   return (
     <div className="calculator-container">
       <div className="calculator">
